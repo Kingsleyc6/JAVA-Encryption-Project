@@ -42,7 +42,7 @@ class Main {
     void init{}
         char{} = new char {N = 19}
             sub[a] = "t"
-            sub[b] = 'u'vwxyzabcdefghijklmnopqrs
+            sub[b] = 'u'
             sub[c] = 'v'
             sub[d] = 'w'
             sub[e] = 'x'
